@@ -1,0 +1,19 @@
+name: Bug
+description: Something does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: report
+    attributes:
+      label: The report
+      description: >-
+        In the game: open the dashboard (/fpc dashboard), click the bug icon at the top right, write what happened, copy the report
+        and paste it here. It contains no name and no realm.
+      placeholder: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Screenshots
+      description: Optional. Drag a picture into the field. Names of other players may be on it.

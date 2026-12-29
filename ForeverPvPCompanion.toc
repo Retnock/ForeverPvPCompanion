@@ -1,0 +1,67 @@
+## Interface: 16001
+## Title: Forever PvP Companion
+## Notes: Your companion for PvP: goals and gear, quests, callouts and maps in battlegrounds, and all your statistics.
+## Notes-deDE: Dein Begleiter fürs PvP: Ziele und Ausrüstung, Quests, Callouts und Karten auf Schlachtfeldern und all deine Statistiken.
+## IconTexture: Interface\AddOns\ForeverPvPCompanion\Media\Logo
+## AddonCompartmentFunc: ForeverPvPCompanion_OnCompartmentClick
+## AddonCompartmentFuncOnEnter: ForeverPvPCompanion_OnCompartmentEnter
+## AddonCompartmentFuncOnLeave: ForeverPvPCompanion_OnCompartmentLeave
+## Author: Retnock
+## Version: 1.0.0
+## SavedVariables: ForeverPvPCompanionDB
+
+Errors.lua
+Language.lua
+German.lua
+Names.lua
+Core.lua
+Data.lua
+Style.lua
+Format.lua
+Window.lua
+Table.lua
+Reputation.lua
+Recorder.lua
+Encounters.lua
+Characters.lua
+Ranges.lua
+Rank.lua
+CallToArms.lua
+Items.lua
+Currency.lua
+History.lua
+Fights.lua
+Gear.lua
+Quests.lua
+Goals.lua
+GuideTexts.lua
+Changelog.lua
+Summary.lua
+Warning.lua
+Widgets.lua
+Controls.lua
+Search.lua
+Messages.lua
+Dashboard.lua
+Battlegrounds.lua
+FightsPage.lua
+GearPage.lua
+QuestsPage.lua
+GoalsPage.lua
+HistoryPage.lua
+Options.lua
+GuidePage.lua
+ReportPage.lua
+ChangelogPage.lua
+Help.lua
+Setup.lua
+Objectives.lua
+Companion.lua
+Example.lua
+Mini.lua
+Map.lua
+Tooltip.lua
+MinimapButton.lua
+AddonLists.lua
+Hotkeys.lua
+Diagnostics.lua

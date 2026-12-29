@@ -1,0 +1,9 @@
+Forever PvP Companion
+Copyright (C) 2026 Retnock
+
+The code is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License,
+version 3, as published by the Free Software Foundation. See the file LICENSE. It comes without any warranty.
+
+Not part of this licence are the name "Forever PvP Companion" and the logo, the book with the crossed swords
+(Media/Logo.tga, Media/Book.tga, Media/MinimapIcon.tga). All rights to them are reserved. A changed version needs a name
+and a logo of its own.
