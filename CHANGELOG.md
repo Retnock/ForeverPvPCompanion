@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 (30 Dec 2026)
+
+### New
+
+- Added quest: "Field of Honor: Week 9" (kill 200 players in Alterac Valley)
+
 ## 1.0.0 (29 Dec 2026)
 
 ### New

@@ -7,6 +7,9 @@ local CHECK_SECONDS = 5
 
 -- Groups are shown in the order of ns.CHANGE_KINDS, note (optional) below them.
 ns.CHANGELOG = {
+    { version = "1.0.1", date = "30 Dec 2026", new = {
+        'Added quest: "Field of Honor: Week 9" (kill 200 players in Alterac Valley)',
+    } },
     { version = "1.0.0", date = "29 Dec 2026", new = {
         "First public release",
         "Goals for items, ranks, reputation, honor, marks, quests and legacy points, each with a forecast",

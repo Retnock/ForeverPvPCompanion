@@ -51,8 +51,8 @@ ns.Localize(PEOPLE)
 -- Quests ---------------------------------------------------------------------------------------
 
 -- Field of Honor: one quest per week, each one opens the next. Rank points and honor from Wowhead's guide
--- (https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards). Weeks 9 and 10 were not out on 2026-12-25;
--- only their place is known.
+-- (https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards). Week 9 from its page there
+-- and https://wowforever.vi.ki/pvp (2026-12-30). Week 10 is not out yet; only its place is known.
 ns.FIELD_OF_HONOR_REWARD = 300 -- honor for each week
 local WEEKS = {
     { quest = 96912, name = "Win 10 duels", points = 500, duels = 10 },
@@ -65,7 +65,7 @@ local WEEKS = {
       hasLegacy = true },
     { quest = 96919, name = "Kill 25 players in the Battle Ring", points = 1000, kills = 25,
       note = "Gurubashi Arena, Stranglethorn Vale" },
-    { quest = 96920, name = "Alterac Valley" },
+    { quest = 96920, name = "Kill 200 players in Alterac Valley", points = 1000, bg = "av", kills = 200 },
     { quest = 96921, name = "Gadgetzan", hasLegacy = true },
 }
 ns.Localize(WEEKS)
